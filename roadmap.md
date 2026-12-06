@@ -14,3 +14,4 @@
 - [x] Página focada só no kit completo (R$ 27,90), sem venda avulsa
 - [x] Ligar botão de compra ao checkout da Cakto — https://pay.cakto.com.br/8mzcyo2_1277510
 - [ ] Conferir entrega dos PDFs pela Cakto (área de membros/e-mail) e decidir o que fazer com a página /obrigado, que ainda consulta o sistema antigo
+- [x] Reformular a página inicial com o visual da referência cafunedecores.site, preservando kit único, preço e checkout atuais
